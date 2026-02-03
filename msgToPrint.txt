@@ -1,0 +1,1 @@
+This message was taken from TXT file by Python and outputted to console 
